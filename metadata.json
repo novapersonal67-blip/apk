@@ -1,0 +1,6 @@
+{
+  "name": "AT POS TRADER",
+  "description": "Multi-tenant SaaS POS and business management platform for Pakistani businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
